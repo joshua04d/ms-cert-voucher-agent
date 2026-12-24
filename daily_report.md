@@ -1,6 +1,6 @@
 # Microsoft Certification Voucher Monitor
 
-Checked: 2026-12-23 10:54 UTC
+Checked: 2026-12-24 10:55 UTC
 Searches with results: 6/8
 Publication window: last 183 days
 Undated results included: False
